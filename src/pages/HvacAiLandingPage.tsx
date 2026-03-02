@@ -181,11 +181,22 @@ export function HvacAiLandingPage() {
         {/* ════ HERO ══════════════════════════════════════════ */}
         <section
           id="hero"
-          className="relative min-h-[100dvh] bg-grid flex flex-col items-center overflow-hidden pt-16"
+          className="relative min-h-[100dvh] flex flex-col items-center overflow-hidden pt-16 bg-[#020817]"
         >
+          {/* Background Image Banner */}
+          <div className="absolute inset-0 z-0">
+            <img 
+              src="/hero-banner.png" 
+              alt="HVAC Technician Team" 
+              className="w-full h-full object-cover opacity-40 mix-blend-overlay"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-[#020817]/40 via-[#020817]/60 to-[#020817]" />
+            <div className="absolute inset-0 bg-grid opacity-30" />
+          </div>
+
           {/* Elegant ambient glow for a clean professional look */}
-          <div className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 w-[1000px] h-[500px] bg-gradient-to-b from-orange-500/10 to-transparent opacity-60 blur-3xl rounded-full" />
-          <div className="pointer-events-none absolute right-0 top-1/4 w-[500px] h-[500px] bg-amber-500/10 blur-[120px] rounded-full" />
+          <div className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 w-[1000px] h-[500px] bg-gradient-to-b from-orange-500/20 to-transparent opacity-50 blur-3xl rounded-full z-0" />
+          <div className="pointer-events-none absolute right-0 top-1/4 w-[500px] h-[500px] bg-amber-500/20 blur-[120px] rounded-full z-0" />
 
           {/* Clean, spacious content area */}
           <div className="relative z-10 w-full mx-auto max-w-4xl px-4 flex-1 flex flex-col justify-center text-center sm:px-6 py-8">
@@ -328,8 +339,8 @@ export function HvacAiLandingPage() {
                       description: "Campaigns drive calls you never pick up, turning your marketing budget into sunk cost.",
                     },
                     {
-                      title: "Evenings on call-back duty",
-                      description: "Owners and dispatchers spend nights returning voicemails instead of recharging.",
+                      title: "The 8:00 PM Emergency Call",
+                      description: "Stop missing high-ticket emergency calls when you're at home with your family. Wake up to booked jobs instead.",
                     },
                   ].map((p, i) => (
                     <Reveal key={p.title} delay={`delay-${(i + 1) * 100}` as any}>
@@ -630,10 +641,10 @@ export function HvacAiLandingPage() {
               <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-[#020817] to-transparent z-10 pointer-events-none" />
               <div className="ticker-track flex items-center gap-4 whitespace-nowrap h-full">
                 {[
-                  "OpenAI", "Realtime Voice APIs", "Google Calendar", "Zapier / n8n",
-                  "Popular HVAC CRMs", "Secure Cloud DB", "Twilio", "Webhook Automations",
-                  "OpenAI", "Realtime Voice APIs", "Google Calendar", "Zapier / n8n",
-                  "Popular HVAC CRMs", "Secure Cloud DB", "Twilio", "Webhook Automations",
+                  "ServiceTitan", "OpenAI", "Realtime Voice APIs", "Jobber",
+                  "Google Calendar", "Housecall Pro", "Zapier / n8n", "Twilio",
+                  "ServiceTitan", "OpenAI", "Realtime Voice APIs", "Jobber",
+                  "Google Calendar", "Housecall Pro", "Zapier / n8n", "Twilio",
                 ].map((item, i) => (
                   <span
                     key={i}
@@ -662,6 +673,15 @@ export function HvacAiLandingPage() {
                     is a lost opportunity. This product is designed to keep your crews booked without
                     adding office headcount.
                   </p>
+                </Reveal>
+
+                <Reveal delay="delay-100" className="mt-8 overflow-hidden rounded-2xl border border-white/10 relative h-64 sm:h-80 shadow-2xl shadow-orange-500/5 group">
+                  <img src="/hvac-tech.png" alt="HVAC Technician checking dispatch app" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#030b1a] via-[#030b1a]/20 to-transparent" />
+                  <div className="absolute bottom-5 left-5 right-5 flex items-center gap-3">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-500/20 text-orange-400 backdrop-blur-md border border-orange-500/30 text-lg">⚡</span>
+                    <p className="font-semibold text-slate-100 text-sm tracking-wide">Direct integration with ServiceTitan, Jobber, and Housecall Pro.</p>
+                  </div>
                 </Reveal>
 
                 <div className="mt-8 grid gap-4 sm:grid-cols-2">
