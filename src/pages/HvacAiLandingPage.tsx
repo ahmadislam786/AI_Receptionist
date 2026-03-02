@@ -55,8 +55,8 @@ function Reveal({
 /* ── Section label ──────────────────────────────────── */
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
-    <p className="inline-flex items-center gap-2 rounded-full border border-cyan-500/25 bg-cyan-500/8 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-cyan-300 mb-4">
-      <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
+    <p className="inline-flex items-center gap-2 rounded-full border border-orange-500/25 bg-orange-500/8 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-300 mb-4">
+      <span className="h-1.5 w-1.5 rounded-full bg-orange-400" />
       {children}
     </p>
   );
@@ -105,7 +105,7 @@ export function HvacAiLandingPage() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           {/* Logo */}
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500/30 to-indigo-500/20 border border-cyan-500/25 text-cyan-300 font-bold text-sm shadow-cyan-glow">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-orange-500/30 to-amber-500/20 border border-orange-500/25 text-amber-300 font-bold text-sm shadow-orange-glow">
               HV
             </div>
             <div className="flex flex-col leading-tight">
@@ -123,7 +123,7 @@ export function HvacAiLandingPage() {
               ["#ecosystem", "Features"],
               ["#about", "About"],
             ].map(([href, label]) => (
-              <a key={href} href={href} className="hover:text-cyan-300 transition-colors duration-200">
+              <a key={href} href={href} className="hover:text-amber-300 transition-colors duration-200">
                 {label}
               </a>
             ))}
@@ -133,7 +133,7 @@ export function HvacAiLandingPage() {
           <div className="flex items-center gap-3">
             <a
               href="#book-demo"
-              className="hidden sm:inline-flex items-center rounded-full bg-gradient-to-r from-cyan-500 to-indigo-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:scale-105 transition-all duration-200"
+              className="hidden sm:inline-flex items-center rounded-full bg-gradient-to-r from-orange-500 to-amber-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 hover:scale-105 transition-all duration-200"
             >
               Book Demo
             </a>
@@ -142,9 +142,9 @@ export function HvacAiLandingPage() {
               className="md:hidden flex flex-col gap-1.5 p-2 group"
               aria-label="Menu"
             >
-              <span className={`block h-0.5 w-6 bg-slate-400 transition-all duration-300 group-hover:bg-cyan-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
-              <span className={`block h-0.5 w-6 bg-slate-400 transition-all duration-300 group-hover:bg-cyan-300 ${menuOpen ? "opacity-0" : ""}`} />
-              <span className={`block h-0.5 w-6 bg-slate-400 transition-all duration-300 group-hover:bg-cyan-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
+              <span className={`block h-0.5 w-6 bg-slate-400 transition-all duration-300 group-hover:bg-amber-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
+              <span className={`block h-0.5 w-6 bg-slate-400 transition-all duration-300 group-hover:bg-amber-300 ${menuOpen ? "opacity-0" : ""}`} />
+              <span className={`block h-0.5 w-6 bg-slate-400 transition-all duration-300 group-hover:bg-amber-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
             </button>
           </div>
         </div>
@@ -168,7 +168,7 @@ export function HvacAiLandingPage() {
                 key={href}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all duration-200"
+                className="rounded-xl px-4 py-2.5 text-sm text-slate-300 hover:bg-orange-500/10 hover:text-amber-300 transition-all duration-200"
               >
                 {label}
               </a>
@@ -184,16 +184,16 @@ export function HvacAiLandingPage() {
           className="relative min-h-[100dvh] bg-grid flex flex-col items-center overflow-hidden pt-16"
         >
           {/* Elegant ambient glow for a clean professional look */}
-          <div className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 w-[1000px] h-[500px] bg-gradient-to-b from-cyan-500/10 to-transparent opacity-60 blur-3xl rounded-full" />
-          <div className="pointer-events-none absolute right-0 top-1/4 w-[500px] h-[500px] bg-indigo-500/10 blur-[120px] rounded-full" />
+          <div className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 w-[1000px] h-[500px] bg-gradient-to-b from-orange-500/10 to-transparent opacity-60 blur-3xl rounded-full" />
+          <div className="pointer-events-none absolute right-0 top-1/4 w-[500px] h-[500px] bg-amber-500/10 blur-[120px] rounded-full" />
 
           {/* Clean, spacious content area */}
           <div className="relative z-10 w-full mx-auto max-w-4xl px-4 flex-1 flex flex-col justify-center text-center sm:px-6 py-8">
 
             <div className="relative z-10">
               <Reveal>
-                <span className="inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-cyan-300">
-                  <span className="h-1.5 w-1.5 rounded-full bg-cyan-400 live-dot" />
+                <span className="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-300">
+                  <span className="h-1.5 w-1.5 rounded-full bg-orange-400 live-dot" />
                   HVAC AI Receptionist for Service Teams
                 </span>
               </Reveal>
@@ -201,7 +201,7 @@ export function HvacAiLandingPage() {
               <Reveal className="mt-8">
                 <h1 className="text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
                   <span className="block text-slate-100">Stop Losing HVAC Work</span>
-                  <span className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400 mt-2">
+                  <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-400 mt-2">
                     to Missed Calls
                   </span>
                 </h1>
@@ -217,7 +217,7 @@ export function HvacAiLandingPage() {
               <Reveal className="mt-10 flex flex-col gap-4 sm:flex-row sm:justify-center" delay="delay-200">
                 <a
                   href="#book-demo"
-                  className="inline-flex items-center justify-center rounded-xl bg-cyan-500 hover:bg-cyan-400 px-8 py-4 text-base font-bold text-[#020817] shadow-lg shadow-cyan-500/20 transition-all duration-200"
+                  className="inline-flex items-center justify-center rounded-xl bg-orange-500 hover:bg-orange-400 px-8 py-4 text-base font-bold text-[#020817] shadow-lg shadow-orange-500/20 transition-all duration-200"
                 >
                   Book Your HVAC Demo →
                 </a>
@@ -272,7 +272,7 @@ export function HvacAiLandingPage() {
               </div>
               <a
                 href="#book-demo"
-                className="rounded-full border border-cyan-500/30 px-5 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/10 transition-all duration-200"
+                className="rounded-full border border-orange-500/30 px-5 py-2 text-xs font-semibold text-amber-300 hover:bg-orange-500/10 transition-all duration-200"
               >
                 Talk to Sales After Listening
               </a>
@@ -395,7 +395,7 @@ export function HvacAiLandingPage() {
                 ].map((label) => (
                   <span
                     key={label}
-                    className="rounded-full border border-slate-700 bg-slate-900/60 px-4 py-1.5 text-xs text-slate-300 hover:border-cyan-500/40 hover:text-cyan-300 transition-all duration-200 cursor-default"
+                    className="rounded-full border border-slate-700 bg-slate-900/60 px-4 py-1.5 text-xs text-slate-300 hover:border-orange-500/40 hover:text-amber-300 transition-all duration-200 cursor-default"
                   >
                     {label}
                   </span>
@@ -463,8 +463,8 @@ export function HvacAiLandingPage() {
                   See how the AI picks up, qualifies, and books heating and cooling jobs.
                 </p>
               </div>
-              <div className="flex items-center gap-2 text-xs text-cyan-300 font-medium">
-                <span className="h-2 w-2 rounded-full bg-cyan-400 live-dot" />
+              <div className="flex items-center gap-2 text-xs text-amber-300 font-medium">
+                <span className="h-2 w-2 rounded-full bg-orange-400 live-dot" />
                 Live activity feed
               </div>
             </Reveal>
@@ -498,7 +498,7 @@ export function HvacAiLandingPage() {
                         <span className="text-slate-300 font-mono">{row.time}</span>
                         <span className="text-slate-400">{row.type}</span>
                         <span className="text-slate-300">{row.action}</span>
-                        <span className="text-cyan-300 font-semibold">{row.saved}</span>
+                        <span className="text-amber-300 font-semibold">{row.saved}</span>
                       </div>
                     ))}
                   </div>
@@ -637,7 +637,7 @@ export function HvacAiLandingPage() {
                 ].map((item, i) => (
                   <span
                     key={i}
-                    className="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-xs text-slate-300 hover:border-cyan-500/40 hover:text-cyan-300 transition-colors cursor-default"
+                    className="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-xs text-slate-300 hover:border-orange-500/40 hover:text-amber-300 transition-colors cursor-default"
                   >
                     {item}
                   </span>
@@ -698,12 +698,12 @@ export function HvacAiLandingPage() {
               {/* Pricing / trust block */}
               <Reveal delay="delay-200">
                 <div className="glass rounded-2xl p-6 space-y-5">
-                  <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-cyan-400">Simple Pricing</h3>
+                  <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-orange-400">Simple Pricing</h3>
                   <div className="space-y-4">
-                    <div className="rounded-xl border border-cyan-500/20 bg-cyan-500/5 p-4">
+                    <div className="rounded-xl border border-orange-500/20 bg-orange-500/5 p-4">
                       <p className="text-sm font-bold text-slate-100">Free Pilot</p>
                       <p className="mt-1 text-xs text-slate-400 leading-relaxed">Try it on your real calls for 2 weeks — small one-time setup fee, no ongoing commitment.</p>
-                      <p className="mt-2 text-[11px] font-semibold text-cyan-300 uppercase tracking-wide">✓ No monthly fee during pilot</p>
+                      <p className="mt-2 text-[11px] font-semibold text-amber-300 uppercase tracking-wide">✓ No monthly fee during pilot</p>
                     </div>
                     <div className="rounded-xl border border-slate-700/50 bg-slate-900/40 p-4">
                       <p className="text-sm font-bold text-slate-100">Pay-Per-Result</p>
@@ -759,7 +759,7 @@ export function HvacAiLandingPage() {
         <section id="book-demo" className="relative overflow-hidden bg-[#020817]">
           {/* Background gradient */}
           <div className="pointer-events-none absolute inset-0">
-            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[500px] w-[500px] rounded-full bg-gradient-to-br from-cyan-500/12 to-indigo-500/12 blur-[80px]" />
+            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-[500px] w-[500px] rounded-full bg-gradient-to-br from-orange-500/12 to-amber-500/12 blur-[80px]" />
           </div>
 
           <div className="relative mx-auto max-w-5xl px-4 py-24 sm:px-6 lg:px-8">
@@ -778,7 +778,7 @@ export function HvacAiLandingPage() {
               <Reveal className="mt-8 flex flex-col sm:flex-row gap-4 justify-center" delay="delay-100">
                 <a
                   href="#"
-                  className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-cyan-500 to-indigo-500 px-10 py-4 text-base font-bold text-white shadow-xl shadow-cyan-500/30 hover:shadow-cyan-500/50 hover:scale-105 transition-all duration-200"
+                  className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-amber-500 px-10 py-4 text-base font-bold text-white shadow-xl shadow-orange-500/30 hover:shadow-orange-500/50 hover:scale-105 transition-all duration-200"
                 >
                   Schedule My HVAC Demo
                 </a>
@@ -819,7 +819,7 @@ export function HvacAiLandingPage() {
               </a>
               <a
                 href="#book-demo"
-                className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-500 to-indigo-500 px-5 py-2 text-sm font-semibold text-white hover:scale-105 transition-all duration-200"
+                className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-orange-500 to-amber-500 px-5 py-2 text-sm font-semibold text-white hover:scale-105 transition-all duration-200"
               >
                 Book Demo
               </a>
@@ -832,14 +832,14 @@ export function HvacAiLandingPage() {
           <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <div className="flex items-center gap-3">
-                <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500/30 to-indigo-500/20 border border-cyan-500/25 text-cyan-300 font-bold text-xs">
+                <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-orange-500/30 to-amber-500/20 border border-orange-500/25 text-amber-300 font-bold text-xs">
                   HV
                 </div>
                 <span className="text-sm font-semibold text-slate-300">HVAC AI Receptionist</span>
               </div>
               <nav className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-600">
                 {["Privacy Policy", "Terms of Service", "Contact"].map((link) => (
-                  <a key={link} href="#" className="hover:text-cyan-400 transition-colors">
+                  <a key={link} href="#" className="hover:text-orange-400 transition-colors">
                     {link}
                   </a>
                 ))}

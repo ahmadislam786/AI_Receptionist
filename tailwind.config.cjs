@@ -6,11 +6,6 @@ module.exports = {
       fontFamily: {
         sans: ["Inter", "system-ui", "ui-sans-serif", "sans-serif"],
       },
-      colors: {
-        cyan: {
-          DEFAULT: "#22d3ee",
-        },
-      },
       backgroundOpacity: {
         8: "0.08",
       },

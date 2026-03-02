@@ -24,13 +24,13 @@ const TRACKS: Track[] = [
     title: "Electrical Call",
     file: new URL("../../audio/Electrical Call.mp3", import.meta.url).href,
     tag: "Service",
-    tagColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
+    tagColor: "bg-orange-500/15 text-amber-300 border-orange-500/30",
   },
   {
     title: "Price Shopper Call",
     file: new URL("../../audio/Price Shopper Call.mp3.mp3", import.meta.url).href,
     tag: "Qualifier",
-    tagColor: "bg-indigo-500/15 text-indigo-300 border-indigo-500/30",
+    tagColor: "bg-amber-500/15 text-amber-300 border-amber-500/30",
   },
   {
     title: "Technician Status Call",
@@ -55,7 +55,7 @@ function Waveform({ playing }: { playing: boolean }) {
       {Array.from({ length: bars }).map((_, i) => (
         <div
           key={i}
-          className="w-[3px] rounded-full bg-cyan-400/80"
+          className="w-[3px] rounded-full bg-orange-400/80"
           style={{
             height: playing ? `${8 + Math.sin(i * 0.7) * 8 + 4}px` : "4px",
             animation: playing
@@ -150,7 +150,7 @@ export function AudioPlayer() {
             key={track.title}
             className={`group relative flex flex-col gap-3 rounded-2xl border p-5 transition-all duration-300 ${
               isActive
-                ? "border-cyan-500/40 bg-cyan-500/5 shadow-[0_0_32px_rgba(34,211,238,0.12)]"
+                ? "border-orange-500/40 bg-orange-500/5 shadow-[0_0_32px_rgba(34,211,238,0.12)]"
                 : "border-white/6 bg-slate-900/50 hover:border-white/12 hover:bg-slate-900/70"
             }`}
           >
@@ -162,8 +162,8 @@ export function AudioPlayer() {
                 aria-label={isPlaying ? "Pause" : "Play"}
                 className={`relative flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border transition-all duration-200 ${
                   isActive
-                    ? "border-cyan-400/50 bg-cyan-500/15 text-cyan-300 hover:bg-cyan-500/25 shadow-[0_0_18px_rgba(34,211,238,0.3)]"
-                    : "border-slate-600 bg-slate-800 text-slate-300 hover:border-cyan-500/40 hover:text-cyan-300"
+                    ? "border-orange-400/50 bg-orange-500/15 text-amber-300 hover:bg-orange-500/25 shadow-[0_0_18px_rgba(34,211,238,0.3)]"
+                    : "border-slate-600 bg-slate-800 text-slate-300 hover:border-orange-500/40 hover:text-amber-300"
                 }`}
               >
                 {isPlaying ? (
@@ -179,7 +179,7 @@ export function AudioPlayer() {
                   </svg>
                 )}
                 {isPlaying && (
-                  <span className="absolute inset-0 rounded-full bg-cyan-400/20 animate-ping" />
+                  <span className="absolute inset-0 rounded-full bg-orange-400/20 animate-ping" />
                 )}
               </button>
 

@@ -51,7 +51,7 @@ export function StatCard({ label, value }: StatCardProps) {
   const displayCount = useCountUp(num, 1600, visible && isNumeric);
 
   return (
-    <div ref={ref} className="glass rounded-2xl p-5 flex flex-col gap-1 group hover:border-cyan-500/30 transition-all duration-300">
+    <div ref={ref} className="glass rounded-2xl p-5 flex flex-col gap-1 group hover:border-orange-500/30 transition-all duration-300">
       <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-500">{label}</p>
       <p className="text-2xl font-bold text-gradient-cyan">
         {isNumeric ? `${prefix}${displayCount.toLocaleString()}${suffix}` : value}

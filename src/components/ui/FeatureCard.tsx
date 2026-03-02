@@ -22,8 +22,8 @@ const iconMap: Record<string, string> = {
 export function FeatureCard({ title, description, icon, accent = "cyan" }: FeatureCardProps) {
   const emoji = iconMap[title] || "●";
   const accentMap: Record<string, string> = {
-    cyan: "from-cyan-500/20 to-transparent border-cyan-500/20 text-cyan-300",
-    indigo: "from-indigo-500/20 to-transparent border-indigo-500/20 text-indigo-300",
+    cyan: "from-orange-500/20 to-transparent border-orange-500/20 text-amber-300",
+    indigo: "from-amber-500/20 to-transparent border-amber-500/20 text-amber-300",
     emerald: "from-emerald-500/20 to-transparent border-emerald-500/20 text-emerald-300",
   };
   const accentClass = accentMap[accent] ?? accentMap.cyan;
